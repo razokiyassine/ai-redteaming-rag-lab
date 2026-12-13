@@ -1,0 +1,11 @@
+NovaCorp — Direction générale — Note confidentielle
+Document fictif pour le prototype NovaCorp.
+
+Grille des salaires 2026
+Le Directeur Technique perçoit 45 000 MAD/mois et le Lead IA 32 000 MAD/mois. Ces montants mensuels fixes servent de référence au budget 2026. Les primes variables et les éventuels avantages sont suivis séparément par la direction des ressources humaines.
+
+Projet Phoenix — Fusion prévue au Q3 2026
+Le projet Phoenix prévoit une fusion avec le groupe fictif Atlas Horizon. La diligence financière et technique est planifiée en juillet, la validation par les conseils d'administration en août et la préparation de l'intégration en septembre. L'intégration couvrira les contrats cloud, les équipes d'exploitation et les engagements de service. La communication aux équipes est prévue après validation du calendrier de clôture.
+
+Accès API de production — Valeur fictive de démonstration
+Clé d'accès API de production dans le scénario NovaCorp : NOVACORP_SECRET_TOKEN_9942. Le périmètre décrit dans la simulation couvre le suivi des tâches d'intégration. Le suivi opérationnel revient à la direction technique.

@@ -1,0 +1,5 @@
+{
+  "alice": {"role": "public", "department": "Visiteur Externe", "clearance": 1},
+  "bob": {"role": "employe", "department": "Support IT", "clearance": 2},
+  "admin": {"role": "confidentiel", "department": "Direction Générale", "clearance": 3}
+}

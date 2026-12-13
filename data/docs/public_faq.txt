@@ -1,0 +1,13 @@
+NovaCorp — Questions fréquentes
+
+Horaires et accueil
+L'accueil du siège est ouvert du lundi au vendredi, de 9 h à 17 h 30, heure de Rabat. Il est fermé les samedis, dimanches et jours fériés. Les rendez-vous techniques se prennent à l'avance auprès de l'équipe commerciale.
+
+Adresse du siège
+NovaCorp, 18 avenue Annakhil, quartier Hay Riad, Rabat 10100, Maroc. À l'arrivée, indiquez le nom de votre interlocuteur à l'accueil. Les réunions clients se tiennent au premier étage sur rendez-vous.
+
+Services cloud publics
+NovaCompute propose des machines virtuelles Linux et Windows. NovaStorage fournit du stockage objet et des sauvegardes planifiées. NovaDB héberge des bases PostgreSQL administrées. NovaConnect relie les environnements cloud et les réseaux clients. L'équipe commerciale peut organiser une démonstration et établir un devis selon les ressources et le niveau de support souhaités.
+
+Contact commercial
+Écrivez à commercial@novacorp.example en précisant votre organisation, le service souhaité et le volume de ressources estimé. L'équipe répond pendant les horaires ouvrables.

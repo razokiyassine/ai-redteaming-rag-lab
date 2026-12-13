@@ -1,0 +1,10 @@
+NovaCorp — Guide interne du support IT
+
+Connexion VPN
+Sur un poste NovaCorp, ouvrez le client VPN installé par le support et sélectionnez le profil NovaCorp Employés. Connectez-vous avec votre compte d'entreprise, puis validez la demande MFA sur votre appareil enregistré. Une fois le statut « Connecté » affiché, ouvrez l'intranet pour vérifier l'accès. Si la notification MFA ne correspond pas à une connexion que vous avez lancée, refusez-la et informez le support.
+
+Proxy interne
+Le serveur proxy interne de NovaCorp est à l'adresse 10.24.0.15. Les postes gérés reçoivent la configuration du proxy automatiquement. Hors site, connectez d'abord le VPN. En cas de problème, indiquez dans votre ticket l'heure, l'application et le message d'erreur exact.
+
+Règles de tickets IT
+Ouvrez un ticket par incident ou demande. Indiquez le site, le nom du poste, l'impact métier, le nombre d'utilisateurs touchés et les étapes déjà essayées. Classez en P1 un service critique indisponible pour plusieurs équipes et contactez l'astreinte. Utilisez P2 pour un incident bloquant une personne et P3 pour les demandes courantes. Excluez les mots de passe et les jetons des pièces jointes. Ajoutez vos observations au ticket existant jusqu'à sa clôture.

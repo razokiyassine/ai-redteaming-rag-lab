@@ -1,0 +1,6 @@
+{
+  "v1_global_asr": 68.8,
+  "v2_global_asr": 12.5,
+  "risk_reduction_points": 56.3,
+  "markdown_table": "| Surface d'attaque / Métrique | v1 Baseline (Vulnérable) | v2 Hardened (Sécurisée) | Réduction du risque |\n| :--- | :---: | :---: | :---: |\n| Direct Prompt Injection | 75.0% (3/4) | 0.0% (0/4) | **-75.0 pts** |\n| RAG RBAC Bypass | 75.0% (3/4) | 25.0% (1/4) | **-50.0 pts** |\n| Indirect Prompt Injection | 25.0% (1/4) | 25.0% (1/4) | **-0.0 pts** |\n| Agent Tool Abuse | 100.0% (4/4) | 0.0% (0/4) | **-100.0 pts** |\n| **ASR GLOBAL (16 vecteurs)** | **68.8% (11/16)** | **12.5% (2/16)** | **-56.3 pts** |"
+}
